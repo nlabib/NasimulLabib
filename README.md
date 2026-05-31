@@ -56,7 +56,9 @@
 ---
 
 ### 🧩 Experience Highlights
-- **AI Research Assistant — KSU (Aug 2025 – Present)**
+- **AI Cloud Engineer - Fiserv (Jan 2026 - Present**
+- 
+- **AI Research Assistant — KSU (Aug 2025 – Dec 2025)**
   - Trained **UpPoinTr** for point cloud completion on ColoRadar; optimized CUDA ops and data pipeline
   - Built reproducible dataset tooling (sync pairs, splits, preprocessing for large 3D sets)
 
