@@ -19,7 +19,7 @@
 ---
 
 ### 🚀 About Me
-- Software Engineering student (B.S., **Kennesaw State University**) · **Expected Dec 2026**
+- Software Engineering student (B.S., **Kennesaw State University**)
 - Dean’s List (Fall 2021, Spring 2021)
 - I enjoy building end-to-end apps, shipping clean UIs, and automating workflows that save people real time.
 
